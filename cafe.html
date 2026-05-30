@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mörk Café — 静かな朝のための場所</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Mono:wght@300;400&family=Noto+Serif+JP:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav>
+      <a class="nav-logo" href="#">Mörk</a>
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="メニューを開閉"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#beans">Beans</a></li>
+        <li><a href="#service">Service</a></li>
+        <li><a href="#story">Story</a></li>
+        <li><a href="#access">Access</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg">
+        <img src="img/cafe_5.jpeg" alt="自然光のコーヒー" />
+      </div>
+      <div class="hero-left">
+        <span class="hero-tag">— Craft Coffee &amp; Slow Morning</span>
+        <h1 class="hero-title">静かな朝を、<br /><em>ここで。</em></h1>
+        <p class="hero-sub">
+          光が差し込む窓際で、<br />
+          言葉のいらない時間を。<br />
+          丁寧に淹れた一杯が、<br />
+          今日をはじめる準備をする。
+        </p>
+        <a href="#menu" class="hero-cta">Menu を見る</a>
+        <div class="hero-scroll">
+          Scroll
+          <span class="scroll-line"></span>
+        </div>
+      </div>
+      <div class="hero-right"></div>
+    </section>
+
+    <!-- CONCEPT -->
+    <section class="concept" id="concept">
+      <div class="concept-left">
+        <span class="section-label anim from-left">01 — Concept</span>
+        <h2 class="concept-heading anim from-left d1">
+          余白が、<br /><em>豊かさだと</em><br />思っている。
+        </h2>
+        <div class="concept-body anim from-left d2">
+          <p>
+            Mörk は、スウェーデン語で「暗闇」を意味します。<br />
+            夜明け前の静けさ、まだ誰もいない朝の空気。<br />
+            その瞬間に触れるような体験をつくりたくて、この店を開きました。
+          </p>
+          <p>
+            メニューは多くありません。<br />
+            素材と向き合い、一杯に時間をかける。<br />
+            それが私たちの仕事です。
+          </p>
+        </div>
+      </div>
+      <div class="concept-right anim from-right d1">
+        <div class="stat-row">
+          <div class="stat-item">
+            <div class="stat-number">07:00</div>
+            <div class="stat-label">開店時間</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">20:00</div>
+            <div class="stat-label">閉店時間</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">3</div>
+            <div class="stat-label">産地の種類</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">7</div>
+            <div class="stat-label">週7日営業</div>
+          </div>
+        </div>
+        <img class="beans-img" src="img/cafe_3.jpeg" alt="焙煎コーヒー豆" />
+        <p class="concept-note">
+          ※ 木曜・金曜は貸切営業あり。<br />
+          詳細はInstagramにてご確認ください。
+        </p>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu-section" id="menu">
+      <div class="menu-header anim from-up">
+        <h2 class="menu-title">Menu</h2>
+        <span class="menu-season">2026年 夏のセレクション</span>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-category anim from-up">
+          <div class="menu-category-name">コーヒー</div>
+          <div class="menu-item">
+            <div class="menu-item-name">
+              エスプレッソ<small>エチオピア イルガチェフェ</small>
+            </div>
+            <span class="menu-item-price">¥550</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-name">
+              フラットホワイト<small>オーツミルク変更可</small>
+            </div>
+            <span class="menu-item-price">¥680</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-name">
+              ハンドドリップ<small>本日のシングルオリジン</small>
+            </div>
+            <span class="menu-item-price">¥750</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-name">
+              コールドブリュー<small>12時間低温抽出</small>
+            </div>
+            <span class="menu-item-price">¥700</span>
+          </div>
+        </div>
+
+        <div class="menu-category anim from-up d1">
+          <div class="menu-category-name">ノンコーヒー</div>
+          <div class="menu-item">
+            <div class="menu-item-name">
+              抹茶ラテ<small>京都 宇治抹茶使用</small>
+            </div>
+            <span class="menu-item-price">¥720</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-name">
+              カモミール＆ハニー<small>オーガニックハーブ</small>
+            </div>
+            <span class="menu-item-price">¥650</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-name">
+              スパークリングウォーター<small>ゲロルシュタイナー</small>
+            </div>
+            <span class="menu-item-price">¥400</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-name">
+              季節のフレッシュジュース<small>毎朝搾りたて</small>
+            </div>
+            <span class="menu-item-price">¥680</span>
+          </div>
+        </div>
+
+        <div class="menu-category anim from-up d2">
+          <div class="menu-category-name">フード</div>
+          <div class="menu-item">
+            <div class="menu-item-name">
+              モーニングプレート<small>トースト・たまご・サラダ</small>
+            </div>
+            <span class="menu-item-price">¥1,100</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-name">
+              カルダモンロール<small>店内手作り</small>
+            </div>
+            <span class="menu-item-price">¥520</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-name">
+              ライ麦パン＆リコッタ<small>季節のコンポート添え</small>
+            </div>
+            <span class="menu-item-price">¥780</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-name">
+              スキル＆グラノーラ<small>国産はちみつ</small>
+            </div>
+            <span class="menu-item-price">¥850</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHOTO STRIP -->
+    <div class="photo-strip anim from-fade">
+      <img src="img/cafe_4.jpeg" alt="カフェ内観" />
+      <img src="img/cafe_17.jpg" alt="コーヒーカップ" />
+      <img src="img/cafe_6.jpeg" alt="コーヒー豆" />
+    </div>
+
+    <!-- BEANS -->
+    <section class="beans-section" id="beans">
+      <div class="beans-intro">
+        <img
+          class="beans-intro-img anim from-scale"
+          src="img/cafe_7.jpg"
+          alt="焙煎コーヒー豆のクローズアップ"
+        />
+        <div>
+          <span class="section-label anim from-right">03 — Our Beans</span>
+          <h2 class="beans-heading anim from-right d1">
+            一杯の背後に、<br /><em>農家の名前がある。</em>
+          </h2>
+          <div class="beans-body anim from-right d2">
+            <p>
+              私たちが扱う豆はすべて、<br />
+              農園・精製方法・収穫年まで追跡できるシングルオリジン。<br />
+              名前のある農家から、顔の見える取引で仕入れています。
+            </p>
+            <p>
+              焙煎は週に2回、少量ずつ。<br />
+              焙煎後72時間以内に提供することを原則としています。<br />
+              鮮度は、味に正直に出る。
+            </p>
+          </div>
+          <!-- Origin list -->
+          <div class="origin-list anim from-right d3">
+            <div class="origin-item">
+              <span class="origin-flag">エチオピア</span>
+              <div class="origin-name">
+                イルガチェフェ G1
+                <small>ナチュラル精製 / フローラル・ベリー・ジャスミン</small>
+              </div>
+              <span class="origin-note">エスプレッソ</span>
+            </div>
+            <div class="origin-item">
+              <span class="origin-flag">コロンビア</span>
+              <div class="origin-name">
+                ウイラ ラ・パルマ農園
+                <small>ウォッシュト精製 / キャラメル・柑橘・ミルクチョコ</small>
+              </div>
+              <span class="origin-note">ハンドドリップ</span>
+            </div>
+            <div class="origin-item">
+              <span class="origin-flag">グアテマラ</span>
+              <div class="origin-name">
+                アンティグア サンタ・クララ
+                <small>ハニー精製 / 黒糖・りんご・アーモンド</small>
+              </div>
+              <span class="origin-note">コールドブリュー</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Triple detail photos -->
+      <div class="beans-triple anim from-fade">
+        <img src="img/cafe_8.jpeg" alt="コーヒー豆 接写" />
+        <img src="img/cafe_9.jpg" alt="コーヒー農園" />
+        <img src="img/cafe_10.jpeg" alt="カッピング" />
+      </div>
+    </section>
+
+    <!-- SERVICE -->
+    <section class="service-section" id="service">
+      <div class="service-header">
+        <span class="section-label anim from-up" style="color: var(--clay)"
+          >04 — Our Service</span
+        >
+        <h2 class="service-title anim from-up d1">
+          気づかれないほど、<br />丁寧に。
+        </h2>
+        <p class="service-sub anim from-up d2">What we quietly do for you</p>
+      </div>
+
+      <!-- Feature: barista photo + text -->
+      <div class="service-feature anim from-fade">
+        <img
+          class="service-feature-img"
+          src="img/cafe_11.jpg"
+          alt="バリスタがラテアートを仕上げる"
+        />
+        <div class="service-feature-body">
+          <span class="service-feature-label">Crafted with intention</span>
+          <h3 class="service-feature-heading">
+            オーダーを聞いた瞬間から、<br />
+            <em>その人のための一杯が始まる。</em>
+          </h3>
+          <p class="service-feature-text">
+            バリスタはすべてSCA認定を取得。<br />
+            豆の特性に合わせてグラインド・抽出温度・タイムを毎回調整します。<br />
+            同じメニューでも、今日の豆の状態に合わせて淹れ方を変える。<br />
+            それがMörkのスタンダードです。
+          </p>
+        </div>
+      </div>
+
+      <!-- Three service cards -->
+      <div class="service-cards">
+        <div class="service-card anim from-up">
+          <img
+            class="service-card-img"
+            src="img/cafe_12.jpg"
+            alt="静かな店内空間"
+          />
+          <div class="service-card-body">
+            <div class="service-card-num">01 — Space</div>
+            <div class="service-card-title">静けさの設計</div>
+            <p class="service-card-text">
+              BGMは控えめに。照明は自然光を基準に設定。<br />
+              あなたの思考を邪魔しない空間を、意図的につくっています。
+            </p>
+          </div>
+        </div>
+        <div class="service-card anim from-up d1">
+          <img
+            class="service-card-img"
+            src="img/cafe_13.jpg"
+            alt="丁寧に提供されるコーヒー"
+          />
+          <div class="service-card-body">
+            <div class="service-card-num">02 — Hospitality</div>
+            <div class="service-card-title">距離感のある温かさ</div>
+            <p class="service-card-text">
+              過剰な接客はしません。<br />
+              必要な時に、必要なだけ。<br />
+              それがここの「おもてなし」です。
+            </p>
+          </div>
+        </div>
+        <div class="service-card anim from-up d2">
+          <img
+            class="service-card-img"
+            src="img/cafe_14.jpeg"
+            alt="コーヒーの知識を伝えるバリスタ"
+          />
+          <div class="service-card-body">
+            <div class="service-card-num">03 — Knowledge</div>
+            <div class="service-card-title">聞けば、教える。</div>
+            <p class="service-card-text">
+              豆の産地・精製・焙煎について、<br />
+              聞かれたら丁寧にお伝えします。<br />
+              コーヒーをもっと好きになってほしいから。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section class="story" id="story">
+      <div class="story-text">
+        <span class="section-label anim from-left">02 — Our Story</span>
+        <h2 class="story-heading anim from-left d1">
+          説明しない美しさを、<br /><em>信じている。</em>
+        </h2>
+        <div class="story-body anim from-left d2">
+          <p>
+            スウェーデンで過ごした数年間、<br />
+            人々は長い冬の暗さの中に美しさを見ていた。<br />
+            削ぎ落とされた部屋、静かな食卓、窓の外の雪。<br />
+            そこには過剰なものが何もなかった。
+          </p>
+          <p>
+            日本に戻り、東京の片隅にこの空間を開いた。<br />
+            声高に主張するのではなく、<br />
+            ただそこにあること。<br />
+            あなたがここにいることで完成する場所を目指した。
+          </p>
+          <p>
+            コーヒーは言葉だと思っている。<br />
+            飲んだ人が、自分の言葉を見つけられるような、<br />
+            そういう一杯を淹れ続けたい。
+          </p>
+        </div>
+      </div>
+      <div class="story-aside anim from-right d1">
+        <div class="story-image-box">
+          <img src="img/cafe_15.jpg" alt="バリスタがポアオーバーで淹れる様子" />
+        </div>
+        <p class="story-caption">
+          Mörk Café<br />
+          東京都渋谷区神山町 x-xx<br />
+          Open daily 07:00 – 18:00
+        </p>
+      </div>
+    </section>
+
+    <!-- ACCESS -->
+    <section class="access" id="access">
+      <div class="access-inner">
+        <div>
+          <span class="section-label anim from-left">03 — Access</span>
+          <h2 class="access-heading anim from-left d1">来店のご案内</h2>
+          <ul class="info-list anim from-left d2">
+            <li class="info-row">
+              <span class="info-key">Address</span>
+              <span class="info-val"
+                >東京都渋谷区神山町 x-xx<br />〒150-0000</span
+              >
+            </li>
+            <li class="info-row">
+              <span class="info-key">Hours</span>
+              <span class="info-val"
+                >07:00 – 18:00<br />年中無休（貸切日を除く）</span
+              >
+            </li>
+            <li class="info-row">
+              <span class="info-key">Access</span>
+              <span class="info-val"
+                >小田急線 代々木八幡駅 徒歩5分<br />東京メトロ 代々木公園駅
+                徒歩7分</span
+              >
+            </li>
+            <li class="info-row">
+              <span class="info-key">Seats</span>
+              <span class="info-val"
+                >店内 16席 / テラス 6席<br />予約不可（貸切を除く）</span
+              >
+            </li>
+            <li class="info-row">
+              <span class="info-key">Instagram</span>
+              <span class="info-val">@mork.cafe</span>
+            </li>
+          </ul>
+        </div>
+        <div class="anim from-right d1">
+          <div class="map-box">
+            <div class="map-pin"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div>
+        <div class="footer-logo">Mörk</div>
+        <div class="footer-tagline">Craft Coffee — Shibuya, Tokyo</div>
+      </div>
+      <div class="footer-right">
+        <div>© 2026 Mörk Café. All rights reserved.</div>
+        <div style="margin-top: 8px">
+          <a href="#">Instagram</a> &nbsp;—&nbsp; <a href="#">Privacy</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- BADGE -->
+    <div class="made-by">
+      <span class="made-by-label">Designed by</span>
+      <span class="made-by-name">ROOM NOTE STUDIO</span>
+    </div>
+  </body>
+</html>
